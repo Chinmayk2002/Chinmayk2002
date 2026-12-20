@@ -27,4 +27,4 @@ Full-Stack & Backend Software Engineer building scalable distributed systems, cl
 | **Backend & Distributed Systems** | `Spring Boot` `Apache Kafka` `Redis` `Node.js` `Express.js` `FastAPI` `REST APIs` |
 | **Cloud, DevOps & Databases** | `Kubernetes (AKS)` `Docker` `Azure` `AWS` `PostgreSQL` `MongoDB` `MySQL` `Linux` |
 | **Frontend** | `React` `Redux` `Tailwind CSS` |
-| **Applied AI & ML** | `PyTorch` `LangChain` `LangGraph` `Generative AI` `RAG` |
+| **Applied AI & ML** | `PyTorch` `LangChain` `LangGraph` `Generative AI` `RAG` `MCP` |
